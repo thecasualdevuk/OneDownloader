@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OneDownloader — save public media from the sites you link to</title>
+<meta name="description" content="A free, open-source Android app that downloads public videos and photos from Instagram, TikTok, X, YouTube and more. No account required, no ads in the app itself.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0f1117;
+    --panel: #171a23;
+    --panel-2: #1e222d;
+    --text: #eef0f6;
+    --muted: #a2a8b8;
+    --accent: #8b7cf6;
+    --accent-2: #6c5ce7;
+    --line: #2a2f3d;
+    --ok: #5ad19b;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: radial-gradient(1200px 600px at 50% -10%, #241f4d 0%, var(--bg) 55%);
+    color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 56px 0 32px; text-align: center; }
+  .mark { width: 84px; height: 84px; margin: 0 auto 20px; display: block; }
+  h1 { font-size: clamp(2rem, 6vw, 2.9rem); line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.02em; }
+  .tagline { font-size: 1.1rem; color: var(--muted); max-width: 620px; margin: 0 auto 28px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+  .btn {
+    display: inline-block; padding: 12px 22px; border-radius: 999px;
+    font-weight: 600; border: 1px solid transparent;
+  }
+  .btn-primary { background: linear-gradient(180deg, var(--accent), var(--accent-2)); color: #fff; }
+  .btn-primary:hover { text-decoration: none; filter: brightness(1.08); }
+  .btn-ghost { border-color: var(--line); color: var(--text); background: var(--panel); }
+  .btn-ghost:hover { text-decoration: none; border-color: var(--accent); }
+  .meta { margin-top: 18px; font-size: 0.86rem; color: var(--muted); }
+  main { padding-bottom: 40px; }
+  section { margin: 44px 0; }
+  h2 { font-size: 1.35rem; margin: 0 0 14px; letter-spacing: -0.01em; }
+  p { margin: 0 0 14px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+  .card h3 { margin: 0 0 6px; font-size: 1rem; }
+  .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.94rem; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.04em; }
+  td:first-child { white-space: nowrap; font-weight: 600; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
+  .pill { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.75rem; background: var(--panel-2); color: var(--muted); }
+  ol, ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  code { background: var(--panel-2); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: 0.88em; }
+  pre { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px; overflow-x: auto; }
+  pre code { background: none; border: 0; padding: 0; font-size: 0.88rem; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--muted); font-size: 0.86rem; }
+  footer p { margin: 0 0 8px; }
+  .kofi { color: var(--ok); }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <svg class="mark" viewBox="0 0 108 108" role="img" aria-label="OneDownloader icon">
+    <path d="M24,0 H84 Q108,0 108,24 V84 Q108,108 84,108 H24 Q0,108 0,84 V24 Q0,0 24,0 Z" fill="#000"/>
+    <path d="M40,28 H47 V47 H40 Z" fill="#fff"/>
+    <path d="M40,28 L40,33 L31,38 L31,33 Z" fill="#fff"/>
+    <path d="M54,28 H66 A9.5,9.5 0 0 1 66,47 H54 Z M60,34 H66 A3.5,3.5 0 0 1 66,41 H60 Z" fill="#fff" fill-rule="evenodd"/>
+    <path d="M50,52 H58 V61 H63 L54,70 L45,61 H50 Z" fill="#B39DFF"/>
+    <path d="M37,71 V77 Q37,80 40,80 H68 Q71,80 71,77 V71" fill="none" stroke="#B39DFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <h1>Save public media, without the clutter</h1>
+  <p class="tagline">OneDownloader is a free, open-source Android app. Paste a link and it saves the public video or photo for you. No account needed, and the app itself shows no ads.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="https://github.com/thecasualdevuk/OneDownloader/releases/latest">Download the APK</a>
+    <a class="btn btn-ghost" href="https://github.com/thecasualdevuk/OneDownloader">View source on GitHub</a>
+  </div>
+  <p class="meta">Version 1.0.0 · Android 7.0+ · GPL-3.0-or-later</p>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>What it does</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Paste and go</h3>
+        <p>Paste a link or share one to the app. It finds the media and downloads in the best quality the source offers.</p>
+      </div>
+      <div class="card">
+        <h3>Reliable downloads</h3>
+        <p>A foreground service finishes the job when you leave the app, one download at a time, with a progress notification.</p>
+      </div>
+      <div class="card">
+        <h3>Your folder</h3>
+        <p>Files go to <code>Download/OneDownloader</code>, or to any folder you pick with the system file picker.</p>
+      </div>
+      <div class="card">
+        <h3>Honest names</h3>
+        <p>Filenames start with the account name where it can be found, including non-Latin names, then the site and a timestamp.</p>
+      </div>
+      <div class="card">
+        <h3>Bring your own cobalt</h3>
+        <p>Point the app at your own cobalt server. It is tried first, with the public instances as a quiet fallback.</p>
+      </div>
+      <div class="card">
+        <h3>Private by default</h3>
+        <p>No analytics, no advertising SDK and no Google Play services. Settings stay on your device.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Supported sites</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Site</th><th>What works</th><th>Account</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Instagram</td><td>Public posts, reels, carousels and public stories; profile photos (public only)</td><td><span class="pill">Optional, private stories</span></td></tr>
+          <tr><td>X / Twitter</td><td>Public posts</td><td><span class="pill">Optional, age-restricted</span></td></tr>
+          <tr><td>TikTok</td><td>Public videos and photo posts</td><td><span class="pill">Not supported</span></td></tr>
+          <tr><td>YouTube</td><td>Public videos and Shorts</td><td><span class="pill">Never used</span></td></tr>
+          <tr><td>Snapchat</td><td>Public Spotlight videos</td><td><span class="pill">Not supported</span></td></tr>
+          <tr><td>Facebook</td><td>Public videos, reels and fb.watch links</td><td><span class="pill">Not supported</span></td></tr>
+          <tr><td>Reddit</td><td>Public video and GIF posts</td><td><span class="pill">Not supported</span></td></tr>
+          <tr><td>Pinterest</td><td>Public image and video pins</td><td><span class="pill">Not supported</span></td></tr>
+          <tr><td>Tumblr</td><td>Public video and audio posts</td><td><span class="pill">Not supported</span></td></tr>
+          <tr><td>Twitch</td><td>Public clips only</td><td><span class="pill">Not supported</span></td></tr>
+          <tr><td>Dailymotion</td><td>Public videos</td><td><span class="pill">Not supported</span></td></tr>
+          <tr><td>Vimeo</td><td>Public videos, subject to Vimeo's own network blocks</td><td><span class="pill">Not supported</span></td></tr>
+          <tr><td>Bluesky</td><td>Public posts</td><td><span class="pill">Not supported</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="meta">Private, age-restricted and members-only content is not supported except where an optional saved account is listed.</p>
+  </section>
+
+  <section>
+    <h2>Install</h2>
+    <ol>
+      <li>Download the APK from <a href="https://github.com/thecasualdevuk/OneDownloader/releases/latest">Releases</a>.</li>
+      <li>Allow installation from that source when Android asks.</li>
+      <li>Open the app and paste a link.</li>
+    </ol>
+    <p>For automatic updates, add <code>https://github.com/thecasualdevuk/OneDownloader</code> in <a href="https://github.com/ImranR98/Obtainium">Obtainium</a>. F-Droid and IzzyOnDroid listings are planned. There is no Google Play build.</p>
+  </section>
+
+  <section>
+    <h2>Build it yourself</h2>
+    <p>You need JDK 17 and Android SDK platform 34.</p>
+    <pre><code>git clone https://github.com/thecasualdevuk/OneDownloader.git
+cd OneDownloader
+./gradlew assembleDebug testDebugUnitTest</code></pre>
+    <p>The debug APK is written to <code>app/build/outputs/apk/debug/app-debug.apk</code>. Release builds are unsigned unless you add your own <code>keystore.properties</code>.</p>
+  </section>
+
+  <section>
+    <h2>Privacy</h2>
+    <p>The app has no analytics or crash reporting of its own and no Google Play services. A link is sent only to the download service that fetches it and to the site it came from. Settings and saved sessions stay in the app's private storage. Nothing is uploaded anywhere else.</p>
+  </section>
+
+  <section>
+    <h2>Ads</h2>
+    <p>OneDownloader does not display its own ads, and the app interface stays ad-free. Some downloads load a public downloader page in a hidden built-in browser; those external pages may contain third-party ads or trackers unless <strong>Block Ads and Trackers</strong> is turned on in Advanced Settings. Sign-in pages are never affected by that setting.</p>
+  </section>
+
+  <section>
+    <h2>Licence and credits</h2>
+    <p>Copyright © 2026 TheCasualDevUK. OneDownloader is free software released under the <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License, version 3 or later</a>. The source code is on <a href="https://github.com/thecasualdevuk/OneDownloader">GitHub</a>.</p>
+    <p>Built with Kotlin, Jetpack Compose, OkHttp, kotlinx.serialization and Coil, all under the Apache License 2.0. Downloads are handled by <a href="https://github.com/imputnet/cobalt">cobalt</a> and public downloader services. Icons for each site belong to their owners and are used only to identify the platform.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>OneDownloader is not affiliated with, endorsed by, or sponsored by any site it supports. All trademarks belong to their respective owners. Only download content you have the right to keep.</p>
+    <p><a class="kofi" href="https://ko-fi.com/thecasualdevuk">Buy me a coffee on Ko-Fi</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

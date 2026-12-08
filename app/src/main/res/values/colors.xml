@@ -1,0 +1,12 @@
+<resources>
+    <color name="primary_text_default_material_dark">#212121</color>
+    <color name="primary_text_default_material_light">#212121</color>
+    <color name="secondary_text_default_material_dark">#757575</color>
+    <color name="secondary_text_default_material_light">#757575</color>
+    <color name="status_bar_color">#000000</color>
+    <color name="window_background_material_light">#FFFFFF</color>
+    <color name="window_background_material_dark">#FFFFFF</color>
+    <color name="ic_launcher_background">#000000</color>
+    <color name="ic_launcher_background_b">#101418</color>
+    <color name="ic_launcher_background_c">#1C1C22</color>
+</resources>

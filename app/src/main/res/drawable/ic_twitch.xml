@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Converted from thesvg.org/icons/twitch - brand colours kept; shown untinted (tint = Color.Unspecified) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="22dp"
+    android:height="25.7dp"
+    android:viewportWidth="2400"
+    android:viewportHeight="2800">
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="m2200 1300-400 400h-400l-350 350v-350H600V200h1600z" />
+
+    <path
+        android:fillColor="#9146FF"
+        android:pathData="M500 0 0 500v1800h600v500l500-500h400l900-900V0H500zm1700 1300-400 400h-400l-350 350v-350H600V200h1600v1100z" />
+
+    <path
+        android:fillColor="#9146FF"
+        android:pathData="M1700 550h200v600h-200zm-550 0h200v600h-200z" />
+</vector>

@@ -1,0 +1,8 @@
+First public release.
+
+• Public downloads from Instagram, X/Twitter, TikTok, YouTube, Snapchat Spotlight, Facebook, Reddit, Pinterest, Tumblr, Twitch, Dailymotion, Vimeo and Bluesky.
+• Optional saved accounts for Instagram and X/Twitter, public-first.
+• Foreground downloads, folder picker, on-device merging.
+• Configurable cobalt instance with public fallback.
+• Account names in filenames, any script.
+• About screen with licence, source and privacy details.

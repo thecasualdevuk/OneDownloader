@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Legacy round icon (pre-Android 8): black disc with the 1D mark. -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M54,0 A54,54 0 0 1 54,108 A54,54 0 0 1 54,0 Z" />
+
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M40,28 H47 V47 H40 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M40,28 L40,33 L31,38 L31,33 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M54,28 H66 A9.5,9.5 0 0 1 66,47 H54 Z M60,34 H66 A3.5,3.5 0 0 1 66,41 H60 Z" />
+    <path
+        android:fillColor="#FFB39DFF"
+        android:pathData="M50,52 H58 V61 H63 L54,70 L45,61 H50 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M37,71 V77 Q37,80 40,80 H68 Q71,80 71,77 V71"
+        android:strokeColor="#FFB39DFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

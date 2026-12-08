@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+.kotlin/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local machine configuration
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+.cxx/
+.DS_Store
+Thumbs.db
+
+# Build artefacts and logs
+*.apk
+*.aab
+*.hprof
+build.log
+debug_*.log
+captures/

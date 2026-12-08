@@ -1,0 +1,41 @@
+OneDownloader saves public media from the sites you link to. Paste a link, or share one to the app, and it finds the video, photo or audio and downloads it in the best quality the source offers. No account is needed. The app shows no ads of its own, and it has no analytics or tracking.
+
+WHAT IT DOES
+• Paste a link and download public videos, photos, carousels and audio.
+• Downloads run one at a time in a foreground service, so they finish even when you leave the app.
+• Files are saved to Download/OneDownloader, or to a folder you choose.
+• Photos, videos and audio are handled, with separate video and audio streams merged on your device where the source provides them that way.
+• Filenames start with the account name when it can be found, then the site and a timestamp.
+• Themes: system, light, dark and AMOLED black.
+
+SUPPORTED SITES
+• Instagram: public posts, reels, carousels and public stories. Profile photos are public-only; private stories need an optional saved account.
+• X / Twitter: public posts. Age-restricted posts may need an optional saved account.
+• TikTok: public videos and photo posts.
+• YouTube: public videos and Shorts.
+• Snapchat: public Spotlight videos only.
+• Facebook: public videos, reels and fb.watch links.
+• Reddit: public video and GIF posts.
+• Pinterest: public image and video pins.
+• Tumblr: public video and audio posts.
+• Twitch: public clips only.
+• Dailymotion: public videos.
+• Vimeo: public videos, subject to Vimeo's own network blocks.
+• Bluesky: public posts.
+
+PRIVATE CONTENT
+Private, age-restricted, members-only and login-only content is not supported except where an optional saved account is offered for Instagram and X/Twitter. All other downloads use public sources only.
+
+PRIVACY
+No analytics or crash reporting of its own, no advertising SDK and no Google Play services. A link is sent only to the download service that fetches it and to the site it came from. Settings and saved sessions stay on your device.
+
+ADS
+OneDownloader does not display its own ads, and the app interface stays ad-free. Some downloads load a public downloader page in a hidden built-in browser; those external pages may contain third-party ads or trackers unless Block Ads and Trackers is turned on in Advanced Settings. Sign-in pages are never affected.
+
+CUSTOM SERVER
+Downloads are handled by cobalt. Two public instances are built in, and you can point the app at your own cobalt server in Advanced Settings. Your server is tried first, with the public instances as a fallback.
+
+LICENCE
+OneDownloader is free software, licensed under the GNU General Public License v3.0 or later. The source code is available on GitHub.
+
+OneDownloader is not affiliated with, endorsed by, or sponsored by any of the sites it supports. All trademarks belong to their respective owners. Only download content you have the right to keep.
