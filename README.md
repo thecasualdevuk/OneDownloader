@@ -109,7 +109,11 @@ details.
 OneDownloader is not affiliated with, endorsed by, or sponsored by Instagram,
 X/Twitter, TikTok, YouTube, Snapchat, Facebook, Reddit, Pinterest, Tumblr,
 Twitch, Dailymotion, Vimeo, Bluesky or cobalt. All trademarks belong to their
-owners. Downloading content may breach a site's terms of service or copyright
-law; only save content you have the right to keep.
+owners.
+
+Users are solely responsible for ensuring they have the rights or permission to
+download and use any media, as OneDownloader does not host content or grant
+copyright permissions. Downloading content may also breach a site's terms of
+service, so only save what you are allowed to keep.
 
 If this is useful to you, you can [buy me a coffee on Ko-Fi](https://ko-fi.com/thecasualdevuk).

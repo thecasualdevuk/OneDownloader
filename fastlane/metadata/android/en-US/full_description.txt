@@ -38,4 +38,6 @@ Downloads are handled by cobalt. Two public instances are built in, and you can 
 LICENCE
 OneDownloader is free software, licensed under the GNU General Public License v3.0 or later. The source code is available on GitHub.
 
-OneDownloader is not affiliated with, endorsed by, or sponsored by any of the sites it supports. All trademarks belong to their respective owners. Only download content you have the right to keep.
+OneDownloader is not affiliated with, endorsed by, or sponsored by any of the sites it supports. All trademarks belong to their respective owners.
+
+Users are solely responsible for ensuring they have the rights or permission to download and use any media, as OneDownloader does not host content or grant copyright permissions. Downloading content may also breach a site's terms of service, so only save what you are allowed to keep.
