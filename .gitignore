@@ -25,3 +25,6 @@ Thumbs.db
 build.log
 debug_*.log
 captures/
+
+# Local agent guidance, not published
+AGENTS.md
