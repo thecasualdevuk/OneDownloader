@@ -47,8 +47,8 @@ are public-only in every mode.
 
 Android 7.0 (API 24) or newer is required. There is no Google Play build. For
 automatic updates, add `https://github.com/thecasualdevuk/OneDownloader` in
-[Obtainium](https://github.com/ImranR98/Obtainium). F-Droid and IzzyOnDroid
-listings are planned.
+[Obtainium](https://github.com/ImranR98/Obtainium). Support for F-Droid may be
+explored in the future if there is sufficient user demand.
 
 The application ID is `io.github.thecasualdevuk.onedownloader`. Builds from
 earlier private versions used a different ID, so they install side by side and
